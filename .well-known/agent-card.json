@@ -25,7 +25,7 @@
   "endpoints": [
     {
       "name": "A2A",
-      "endpoint": "https://your-vercel-subdomain.vercel.app/.well-known/agent-card.json",
+      "endpoint": "https://alphabounty.vercel.app/.well-known/agent-card.json",
       "version": "0.3.0"
     }
   ],
